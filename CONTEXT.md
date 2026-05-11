@@ -40,8 +40,11 @@ _Avoid_: Big bad, BBEG, villain (use villain for minor antagonists; Main Antagon
 **Quirk**: A visibly perceivable trait of an NPC that players always have access to — no roll required. The surface layer of an NPC's personality.
 _Avoid_: Trait, personality trait
 
-**Secret**: A story element known to the DM but not yet revealed to the Party. Can belong to an NPC, Location, Encounter, PC, or Story Arc. Revealed through player agency, dice rolls, or DM narration at the right narrative moment.
-_Avoid_: Hidden knowledge, lore (Lore = general world history, publicly knowable; a Secret is specifically unrevealed)
+**Lore**: A piece of historical or background knowledge about the Campaign Setting — the history of a place, the origin of a bloodline, the fall of an ancient civilization. Lore can stand alone or be anchored to a Location, NPC, or Faction. Well-known Lore is available to any player; obscure Lore requires investigation (a roll, a quest, a sage). Lore that the Party hasn't discovered yet may be wrapped in a Secret.
+_Avoid_: History, backstory, background (Lore is canonical; use those only when the context is clearly non-domain)
+
+**Secret**: A story element known to the DM but not yet revealed to the Party. Can belong to an NPC, Location, Encounter, PC, Story Arc, or Lore entry. Revealed through player agency, dice rolls, or DM narration at the right narrative moment.
+_Avoid_: Hidden knowledge (Lore = general Campaign Setting history; a Secret is specifically unrevealed)
 
 **Location**: Any named place a Party can visit, at any scale — a continent, a city, a dungeon, a single room within a castle. Locations are recursive: a Location can contain zero or more child Locations.
 _Avoid_: Area, zone, place, region (use Location regardless of scale)
@@ -87,7 +90,8 @@ _Avoid_: Session notes, prep doc, DM screen
 - An **NPC** belongs to a **Campaign Setting** but its state is shaped by **Campaign** events; may belong to one or more **Factions**
 - A **PC** belongs to a **Campaign**; their backstory is anchored in the **Campaign Setting**
 - Every **NPC** has exactly one **Quirk** and zero or more **Secrets**
-- A **Secret** can belong to an **NPC**, **Location**, **Story Arc**, or **PC**
+- A **Secret** can belong to an **NPC**, **Location**, **Story Arc**, **PC**, or **Lore** entry
+- **Lore** can be anchored to a **Location**, **NPC**, or **Faction**, or exist independently
 - A **World Snapshot** is derived from **Campaign History**
 - **Skills** operate on **Campaign History** and **World Snapshots** as context
 - **Raw Content** is transformed into structured knowledge base entries via **Ingestion**
@@ -104,4 +108,4 @@ _Avoid_: Session notes, prep doc, DM screen
 - **"module"** — resolved: always means a published D&D sourcebook, not a software module
 - **"skill"** — resolved: always means a markdown context file for an AI agent; never a D&D character skill (Stealth, Perception, etc.)
 - **"world"** — resolved: the canonical term is Campaign Setting; "world" was used early in ideation but should not appear in code, file names, or documentation
-- **"lore"** — resolved: general Campaign Setting history that is publicly knowable within the setting; distinct from a Secret, which is specifically unrevealed to the Party
+- **"lore"** — resolved: Lore is a first-class entity — standalone historical/background knowledge about the Campaign Setting, which may be well-known, obscure, or wrapped in a Secret
